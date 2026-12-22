@@ -2,12 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://blairconrad.com/new-ebooks-at-downloadlibrary</id>
   <title>Blair's list of new e-books at downloadLibrary</title>
-  <updated>2026-12-21T19:57:40.332251+00:00</updated>
+  <updated>2026-12-22T17:42:23.031483+00:00</updated>
   <author>
     <name>Blair Conrad</name>
     <email>blair@blairconrad.com</email>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>13091415</id>
+    <title>Royal Witch by Philippa Gregory is in the downloadLibrary</title>
+    <updated>2026-12-22T17:42:23.094989+00:00</updated>
+    <content type="html">
+&lt;a href="https://downloadlibrary.overdrive.com/media/13091415"&gt;
+&lt;img src="https://img2.od-cdn.com/ImageType-150/0293-1/{3269DA64-2FA5-4E89-91D5-581ACE73A9B0}IMG150.JPG"&gt;
+&lt;h2&gt;Royal Witch&lt;/h2&gt;
+
+&lt;/a&gt;
+is an ebook and is available at the downloadLibrary.
+&lt;p&gt;Subjects: Fantasy, Fiction, Historical Fiction, Literature&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;b&gt;&lt;i&gt;Royal Witch&lt;/i&gt;: the gripping new novel from the international bestselling author.&lt;/b&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;Ambition. Sorcery. Treason. How far will one woman dare to go?&lt;/b&gt;&lt;/p&gt;&lt;p&gt;1420. Eleanor Cobham arrives at the court of Henry V. Pretty...
+&lt;/blockquote&gt;
+&lt;p&gt;Look it up &lt;a href="https://www.goodreads.com/search?q=Royal%20Witch%20Philippa%20Gregory"&gt;on Goodreads&lt;/a&gt;.
+</content>
+    <link href="https://downloadlibrary.overdrive.com/media/13091415"/>
+    <published>2026-12-22T17:42:23.094989+00:00</published>
+  </entry>
   <entry>
     <id>13295715</id>
     <title>Build or Die by Ned Resnikoff is in the downloadLibrary</title>
